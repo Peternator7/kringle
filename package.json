@@ -1,0 +1,14 @@
+{
+  "name": "kringle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "test": "node --test",
+    "start": "python3 -m http.server 8080 --directory public"
+  },
+  "devDependencies": {
+    "wordlist-english": "^1.2.1"
+  }
+}
